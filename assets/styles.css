@@ -402,7 +402,8 @@ button { font-family: inherit; }
 }
 .calendly-wrap { width: 100%; max-width: 1000px; margin: 0 auto; padding: 0 24px 48px; }
 .calendly-wrap iframe,
-.calendly-wrap .calendly-inline-widget {
+.calendly-wrap .calendly-inline-widget,
+.calendly-wrap .cal-embed {
   width: 100% !important;
   min-height: 700px;
   border: 0;
@@ -416,7 +417,8 @@ button { font-family: inherit; }
   .book-eyebrow { font-size: 8px; letter-spacing: .08em; }
   .calendly-wrap { padding: 0 12px 36px; }
   .calendly-wrap iframe,
-  .calendly-wrap .calendly-inline-widget { min-height: 600px; }
+  .calendly-wrap .calendly-inline-widget,
+  .calendly-wrap .cal-embed { min-height: 600px; }
 }
 
 /* =========================================================
